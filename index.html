@@ -480,7 +480,7 @@ a:hover { text-decoration: underline; }
   <section class="about" aria-labelledby="about-heading">
     <h2 id="about-heading">About Me</h2>
     <p>I'm a full-stack developer from Turkey building developer tools and contributing to open-source infrastructure. I work across the entire stack — from low-level packet capture in Rust to real-time dashboards in Next.js.</p>
-    <p>I'm currently a collaborator on <a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">CLI-Anything</a> (30k+ ★) with review and merge access. I've also contributed to <a href="https://github.com/pbatard/rufus" target="_blank" rel="noopener">Rufus</a> (35k+ ★) and <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank" rel="noopener">github-profile-trophy</a> (6k+ ★).</p>
+    <p>I'm currently a collaborator on <a href="https://github.com/HKUDS/CLI-Anything" target="_blank" rel="noopener">CLI-Anything</a> (70k+ ★) with review and merge access. I've also contributed to <a href="https://github.com/pbatard/rufus" target="_blank" rel="noopener">Rufus</a> (35k+ ★) and <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank" rel="noopener">github-profile-trophy</a> (6k+ ★).</p>
   </section>
 
   <section class="section" aria-labelledby="oss-heading">
@@ -500,7 +500,7 @@ a:hover { text-decoration: underline; }
             <div class="oss-desc-text">Making all software agent-native. Active collaborator with review &amp; merge access.</div>
           </td>
           <td><span class="oss-badge">Collaborator</span></td>
-          <td class="oss-stars"><span aria-hidden="true">★</span> <span class="sr-only">Stars:</span>30k+</td>
+          <td class="oss-stars"><span aria-hidden="true">★</span> <span class="sr-only">Stars:</span>70k+</td>
         </tr>
         <tr>
           <td class="oss-name-cell">
@@ -512,7 +512,7 @@ a:hover { text-decoration: underline; }
         </tr>
         <tr>
           <td class="oss-name-cell">
-            <a href="https://github.com/ryo-ma/github-profile-trophy/pulls?q=author%3Aomerarslan0" target="_blank" rel="noopener">ryo-ma/github-profile-trophy</a>
+            <a href="https://github.com/ryo-ma/github-profile-trophy/pull/418" target="_blank" rel="noopener">ryo-ma/github-profile-trophy</a>
             <div class="oss-desc-text">GitHub stat trophies. Fixed content-type headers and password-less Redis auth.</div>
           </td>
           <td><span class="oss-badge">Contributor</span></td>
@@ -524,6 +524,44 @@ a:hover { text-decoration: underline; }
 
   <section class="section" aria-labelledby="projects-heading">
     <h2 id="projects-heading">Projects</h2>
+    <article class="project-card" style="margin-bottom: 20px;">
+      <h3><a href="https://github.com/fleetifydev/fleetify" target="_blank" rel="noopener">Fleetify</a></h3>
+      <p>Every model, every agent, one window. A desktop command center to launch, steer and watch Claude Code, Codex, OpenCode and more side by side. <a href="https://fleetify.dev" target="_blank" rel="noopener">fleetify.dev →</a></p>
+      <div class="project-arch-grid">
+        <div class="arch-item">
+          <strong>Rust</strong>
+          <span>backend</span>
+        </div>
+        <div class="arch-item">
+          <strong>TypeScript</strong>
+          <span>frontend</span>
+        </div>
+      </div>
+      <ul class="project-tech" aria-label="Technologies">
+        <li>Rust</li><li>TypeScript</li><li>AI agents</li>
+      </ul>
+    </article>
+    <article class="project-card" style="margin-bottom: 20px;">
+      <h3><a href="https://github.com/nookwright/nookdb" target="_blank" rel="noopener">nookdb</a></h3>
+      <p>Schema-first, reactive, local-first database for Electron. Rust core with a NAPI binding, published on <a href="https://www.npmjs.com/package/nookdb" target="_blank" rel="noopener">npm</a> with prebuilt binaries for Windows, macOS and Linux.</p>
+      <div class="project-arch-grid">
+        <div class="arch-item">
+          <strong>Rust</strong>
+          <span>core</span>
+        </div>
+        <div class="arch-item">
+          <strong>NAPI</strong>
+          <span>binding</span>
+        </div>
+        <div class="arch-item">
+          <strong>TypeScript</strong>
+          <span>electron / react</span>
+        </div>
+      </div>
+      <ul class="project-tech" aria-label="Technologies">
+        <li>Rust</li><li>N-API</li><li>Electron</li><li>React</li><li>TypeScript</li>
+      </ul>
+    </article>
     <article class="project-card" style="margin-bottom: 20px;">
       <h3><a href="https://github.com/omerarslan0/geodesic" target="_blank" rel="noopener">Geodesic</a></h3>
       <p>Bend light through gravity wells and turn it into art. Interactive generative art tool that ray-traces 1000+ light rays through curved spacetime in real time, with a 3D spacetime mesh, particle trajectories, and one-click PNG export. <a href="https://geodesic-phi.vercel.app" target="_blank" rel="noopener">Try it live →</a></p>
@@ -551,7 +589,7 @@ a:hover { text-decoration: underline; }
     </article>
     <article class="project-card">
       <h3><a href="https://github.com/omerarslan0/AetherLens" target="_blank" rel="noopener">AetherLens</a></h3>
-      <p>Real-time network traffic analysis and security anomaly detection platform. Detects port scans, protocol mismatches, and suspicious outbound connections in real-time.</p>
+      <p>Real-time network traffic monitoring. Captures packets in Rust, attributes each connection to its process, and flags suspicious outbound Telnet, SMB, RDP and IRC traffic on a live dashboard.</p>
       <div class="project-arch-grid">
         <div class="arch-item">
           <strong>Rust</strong>
